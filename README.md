@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Emdzad
 
-<!--
-**emdzadaldzic/emdzadaldzic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a WordPress designer and developer from Slovenia. I design and build websites, take care of copywriting when a client needs it, and make sure they are mobile responsive (work well on phones).
 
-Here are some ideas to get you started:
+I'm also learning to build AI automations with n8n and will add them here as I finish them.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Websites
+
+- [ETS Instalacije](https://ets-instalacije.com): plumbing, heating and cooling company in Slovenia (client website)
+- [PND](https://pnd.si): philatelic society in Slovenia (client website)
+- [Lucky Tomato](https://pacific-lavender-dolphin-31.hostingersite.com): pizza and pasta restaurant (concept project)
+- [Studio RAZ](https://essential-lightpink-buffalo-45.hostingersite.com): architecture studio (concept project)
+
+## Tools
+
+WordPress, Elementor, WooCommerce, Kadence, Astra, Spectra, n8n
